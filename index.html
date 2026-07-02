@@ -1,0 +1,1554 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Surpanch | Luxury Heritage Hotel & Palace, Rajasthan</title>
+  <meta name="description" content="Experience the ultimate fusion of elegant Indian royalty and contemporary luxury at Surpanch, Udaipur's premier heritage palace hotel. Book your royal retreat.">
+  <meta name="keywords" content="Surpanch hotel, luxury palace hotel Rajasthan, heritage resort Udaipur, royal Indian hospitality, 5-star hotel Jodhpur, premium resort India">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Tailwind Configuration -->
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            maroon: {
+              DEFAULT: '#9C2A2A',
+              light: '#B23B3B',
+              dark: '#7D1F1F',
+              muted: 'rgba(156, 42, 42, 0.1)',
+            },
+            gold: {
+              DEFAULT: '#D4AF37',
+              light: '#E6C655',
+              dark: '#AA8825',
+              muted: 'rgba(212, 175, 55, 0.15)',
+            },
+            cream: {
+              DEFAULT: '#F5F0E6',
+              light: '#FAF7F2',
+              dark: '#E2DAC8',
+            },
+            teal: {
+              DEFAULT: '#0B2527',
+              light: '#143C3F',
+              dark: '#051213',
+            }
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'serif'],
+            sans: ['"Montserrat"', 'sans-serif'],
+          },
+          spacing: {
+            '128': '32rem',
+            '144': '36rem',
+          },
+          boxShadow: {
+            'gold': '0 4px 20px -2px rgba(212, 175, 55, 0.3)',
+            'gold-lg': '0 10px 25px -3px rgba(212, 175, 55, 0.4)',
+            'maroon': '0 4px 20px -2px rgba(156, 42, 42, 0.3)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom Styles for Scroll Reveal and Luxury Finishes -->
+  <style type="text/css">
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #051213;
+    }
+    .light ::-webkit-scrollbar-track {
+      background: #FAF7F2;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #D4AF37;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #AA8825;
+    }
+
+    /* Scroll Reveal Base CSS */
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1), transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    
+    .reveal-left {
+      opacity: 0;
+      transform: translateX(-50px);
+      transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1), transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal-left.active {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .reveal-right {
+      opacity: 0;
+      transform: translateX(50px);
+      transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1), transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal-right.active {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    /* Palace Arch Frame */
+    .arch-frame {
+      clip-path: ellipse(50% 50% at 50% 50%);
+    }
+    
+    /* Decorative Grid Lines */
+    .deco-grid {
+      background-size: 40px 40px;
+      background-image: linear-gradient(to right, rgba(212, 175, 55, 0.05) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(212, 175, 55, 0.05) 1px, transparent 1px);
+    }
+    
+    /* Elegant Underline */
+    .luxe-underline {
+      position: relative;
+    }
+    .luxe-underline::after {
+      content: '';
+      position: absolute;
+      bottom: -8px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 60px;
+      height: 2px;
+      background: #D4AF37;
+    }
+    .luxe-underline-left::after {
+      content: '';
+      position: absolute;
+      bottom: -8px;
+      left: 0;
+      width: 60px;
+      height: 2px;
+      background: #D4AF37;
+    }
+  </style>
+</head>
+<body class="bg-teal dark:bg-teal text-cream-light font-sans antialiased transition-colors duration-500 light:bg-cream-light light:text-teal">
+
+  <!-- Floating Elements -->
+  <!-- Floating Contact/Booking Helper -->
+  <div class="fixed bottom-6 right-6 z-40 flex flex-col space-y-3">
+    <!-- Theme Toggle Floating -->
+    <button id="theme-toggle-floating" aria-label="Toggle Theme" class="flex items-center justify-center w-12 h-12 rounded-full bg-gold hover:bg-gold-light text-teal dark:text-teal font-semibold shadow-gold transition duration-300 hover:scale-110">
+      <i id="theme-icon-floating" class="fa-solid fa-sun text-lg"></i>
+    </button>
+    <!-- Back to Top -->
+    <a href="#" id="back-to-top" aria-label="Back to Top" class="hidden flex items-center justify-center w-12 h-12 rounded-full bg-maroon hover:bg-maroon-light text-cream shadow-maroon transition duration-300 hover:scale-110">
+      <i class="fa-solid fa-arrow-up"></i>
+    </a>
+  </div>
+
+  <!-- Booking Modal Container -->
+  <div id="booking-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-teal/80 backdrop-blur-md opacity-0 pointer-events-none transition-opacity duration-300">
+    <div class="relative w-full max-w-2xl bg-teal-light dark:bg-teal-light light:bg-white text-cream-light light:text-teal p-8 md:p-10 rounded-2xl border border-gold/30 shadow-gold-lg max-h-[90vh] overflow-y-auto transform scale-95 transition-transform duration-300">
+      
+      <!-- Close Button -->
+      <button onclick="closeBookingModal()" class="absolute top-4 right-4 text-gold hover:text-gold-light text-2xl transition duration-300 focus:outline-none" aria-label="Close modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <!-- Modal Content -->
+      <div id="modal-form-content">
+        <div class="text-center mb-6">
+          <p class="text-gold font-serif text-sm tracking-widest uppercase">Reservations</p>
+          <h2 class="text-3xl font-serif text-cream-light light:text-maroon font-bold mt-1">Book Your Royal Sojourn</h2>
+          <div class="w-16 h-0.5 bg-gold mx-auto mt-3"></div>
+        </div>
+
+        <form id="reservation-form" onsubmit="handleBookingSubmit(event)" class="space-y-5">
+          <!-- Room Selection -->
+          <div>
+            <label for="modal-room-type" class="block text-xs font-semibold uppercase tracking-wider text-gold mb-2">Select Suite / Villa</label>
+            <div class="relative">
+              <select id="modal-room-type" name="roomType" required class="w-full bg-teal dark:bg-teal light:bg-cream-light border border-gold/30 rounded-lg py-3 px-4 text-cream-light light:text-teal appearance-none focus:outline-none focus:border-gold transition duration-300">
+                <option value="" disabled selected>Choose your sanctuary...</option>
+                <option value="Deluxe Courtyard Room">Deluxe Courtyard Room — From ₹18,000 / Night</option>
+                <option value="Royal Heritage Suite">Royal Heritage Suite — From ₹28,000 / Night</option>
+                <option value="Presidential Palace Suite">Presidential Palace Suite — From ₹45,000 / Night</option>
+                <option value="Heritage Sanctuary Villa">Heritage Sanctuary Villa — From ₹60,000 / Night</option>
+              </select>
+              <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-gold">
+                <i class="fa-solid fa-chevron-down text-sm"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dates Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div>
+              <label for="modal-check-in" class="block text-xs font-semibold uppercase tracking-wider text-gold mb-2">Check-in Date</label>
+              <input type="date" id="modal-check-in" name="checkIn" required class="w-full bg-teal dark:bg-teal light:bg-cream-light border border-gold/30 rounded-lg py-3 px-4 text-cream-light light:text-teal focus:outline-none focus:border-gold transition duration-300">
+            </div>
+            <div>
+              <label for="modal-check-out" class="block text-xs font-semibold uppercase tracking-wider text-gold mb-2">Check-out Date</label>
+              <input type="date" id="modal-check-out" name="checkOut" required class="w-full bg-teal dark:bg-teal light:bg-cream-light border border-gold/30 rounded-lg py-3 px-4 text-cream-light light:text-teal focus:outline-none focus:border-gold transition duration-300">
+            </div>
+          </div>
+
+          <!-- Guests Selector -->
+          <div class="grid grid-cols-2 gap-4">
+            <div>
+              <label for="modal-adults" class="block text-xs font-semibold uppercase tracking-wider text-gold mb-2">Adults (12+ yrs)</label>
+              <div class="relative">
+                <select id="modal-adults" name="adults" class="w-full bg-teal dark:bg-teal light:bg-cream-light border border-gold/30 rounded-lg py-3 px-4 text-cream-light light:text-teal appearance-none focus:outline-none focus:border-gold transition duration-300">
+                  <option value="1">1 Guest</option>
+                  <option value="2" selected>2 Guests</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                </select>
+                <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-gold">
+                  <i class="fa-solid fa-chevron-down text-sm"></i>
+                </div>
+              </div>
+            </div>
+            <div>
+              <label for="modal-children" class="block text-xs font-semibold uppercase tracking-wider text-gold mb-2">Children (0-11 yrs)</label>
+              <div class="relative">
+                <select id="modal-children" name="children" class="w-full bg-teal dark:bg-teal light:bg-cream-light border border-gold/30 rounded-lg py-3 px-4 text-cream-light light:text-teal appearance-none focus:outline-none focus:border-gold transition duration-300">
+                  <option value="0" selected>0 Children</option>
+                  <option value="1">1 Child</option>
+                  <option value="2">2 Children</option>
+                  <option value="3">3 Children</option>
+                </select>
+                <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-gold">
+                  <i class="fa-solid fa-chevron-down text-sm"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Special Requests -->
+          <div>
+            <label for="modal-requests" class="block text-xs font-semibold uppercase tracking-wider text-gold mb-2">Special Requests & Dietary Requirements</label>
+            <textarea id="modal-requests" name="requests" rows="3" placeholder="Dietary preferences, airport transfer requests, early check-in details..." class="w-full bg-teal dark:bg-teal light:bg-cream-light border border-gold/30 rounded-lg py-3 px-4 text-cream-light light:text-teal focus:outline-none focus:border-gold transition duration-300"></textarea>
+          </div>
+
+          <!-- Submit Button -->
+          <div class="pt-2">
+            <button type="submit" class="w-full py-4 bg-gold hover:bg-gold-light text-teal font-bold uppercase tracking-widest text-sm rounded-lg transition duration-300 shadow-gold hover:scale-[1.02] transform">
+              Confirm Reservation Request
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Success Content (Hidden by default) -->
+      <div id="modal-success-content" class="hidden text-center py-10 space-y-6">
+        <div class="inline-flex items-center justify-center w-20 h-20 rounded-full bg-gold/20 text-gold border border-gold mb-2">
+          <i class="fa-solid fa-check text-4xl"></i>
+        </div>
+        <div>
+          <p class="text-gold font-serif text-sm tracking-widest uppercase">Reservation Confirmed</p>
+          <h2 class="text-3xl font-serif text-cream-light light:text-maroon font-bold mt-1">Padharo Mhare Des</h2>
+          <div class="w-16 h-0.5 bg-gold mx-auto mt-3"></div>
+        </div>
+        <p class="text-cream/80 light:text-teal/80 max-w-md mx-auto">
+          Thank you for choosing Surpanch. Your booking request has been successfully registered. A dedicated royal butler will contact you within the hour to finalize your curated itinerary.
+        </p>
+        <div class="p-4 bg-teal dark:bg-teal light:bg-cream-light rounded-xl border border-gold/10 inline-block">
+          <span class="text-xs uppercase tracking-wider text-gold block">Booking Reference</span>
+          <span class="text-xl font-mono font-bold tracking-widest text-cream-light light:text-teal" id="booking-reference-id">SP-783281</span>
+        </div>
+        <div>
+          <button onclick="closeBookingModal()" class="px-8 py-3 border border-gold text-gold hover:bg-gold hover:text-teal font-bold uppercase tracking-wider text-xs rounded transition duration-300">
+            Close Window
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header / Navbar -->
+  <header id="sticky-header" class="fixed top-0 left-0 right-0 z-40 w-full transition-all duration-500 border-b border-transparent bg-transparent">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      
+      <!-- Brand Logo -->
+      <a href="#" class="flex flex-col text-left group">
+        <span class="font-serif text-3xl font-bold tracking-wider text-gold group-hover:text-gold-light transition duration-300">SURPANCH</span>
+        <span class="text-[9px] uppercase tracking-[0.25em] text-cream/70 dark:text-cream/70 light:text-teal/70 -mt-1 font-semibold">Heritage Palace</span>
+      </a>
+
+      <!-- Desktop Nav Menu -->
+      <nav class="hidden lg:flex items-center space-x-6">
+        <a href="#" class="text-sm font-medium uppercase tracking-wider hover:text-gold transition duration-300 text-gold border-b-2 border-gold pb-1">Home</a>
+        <a href="#rooms" class="text-sm font-medium uppercase tracking-wider hover:text-gold transition duration-300 text-cream-light light:text-teal pb-1">Rooms & Suites</a>
+        <a href="#experiences" class="text-sm font-medium uppercase tracking-wider hover:text-gold transition duration-300 text-cream-light light:text-teal pb-1">Experiences</a>
+        <a href="#dining" class="text-sm font-medium uppercase tracking-wider hover:text-gold transition duration-300 text-cream-light light:text-teal pb-1">Dining</a>
+        <a href="#wellness" class="text-sm font-medium uppercase tracking-wider hover:text-gold transition duration-300 text-cream-light light:text-teal pb-1">Wellness</a>
+        <a href="#gallery" class="text-sm font-medium uppercase tracking-wider hover:text-gold transition duration-300 text-cream-light light:text-teal pb-1">Gallery</a>
+        <a href="#about" class="text-sm font-medium uppercase tracking-wider hover:text-gold transition duration-300 text-cream-light light:text-teal pb-1">About Us</a>
+        <a href="#contact" class="text-sm font-medium uppercase tracking-wider hover:text-gold transition duration-300 text-cream-light light:text-teal pb-1">Contact</a>
+      </nav>
+
+      <!-- Nav CTAs & Toggles -->
+      <div class="hidden sm:flex items-center space-x-4">
+        <!-- Light/Dark Mode Switcher -->
+        <button id="theme-toggle" aria-label="Toggle Dark Mode" class="p-2.5 rounded-full text-gold hover:bg-gold/10 hover:text-gold-light transition duration-300">
+          <i id="theme-icon" class="fa-solid fa-sun text-lg"></i>
+        </button>
+        <!-- Booking CTA -->
+        <button onclick="openBookingModal()" class="px-6 py-2.5 bg-gold hover:bg-gold-light text-teal font-bold uppercase tracking-widest text-xs rounded shadow-gold hover:scale-105 transform transition duration-300">
+          Book Now
+        </button>
+      </div>
+
+      <!-- Mobile Hamburger Toggle -->
+      <div class="flex lg:hidden items-center space-x-3">
+        <!-- Mode Switcher Mobile -->
+        <button id="theme-toggle-mobile" aria-label="Toggle Dark Mode" class="p-2 text-gold focus:outline-none">
+          <i id="theme-icon-mobile" class="fa-solid fa-sun text-lg"></i>
+        </button>
+        <button onclick="openMobileMenu()" class="p-2 text-cream-light light:text-teal focus:outline-none" aria-label="Open Navigation Menu">
+          <i class="fa-solid fa-bars-staggered text-2xl"></i>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu (Slide-out Overlay) -->
+  <div id="mobile-menu" class="fixed inset-y-0 right-0 z-50 w-full max-w-sm bg-teal-dark dark:bg-teal-dark light:bg-cream-light text-cream-light light:text-teal p-6 shadow-2xl border-l border-gold/20 transform translate-x-full transition-transform duration-300">
+    <div class="flex items-center justify-between mb-8">
+      <span class="font-serif text-2xl font-bold tracking-wider text-gold">SURPANCH</span>
+      <button onclick="closeMobileMenu()" class="text-gold hover:text-gold-light text-2xl" aria-label="Close Navigation Menu">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <!-- Navigation List -->
+    <nav class="flex flex-col space-y-4 mb-8">
+      <a href="#" onclick="closeMobileMenu()" class="text-lg font-serif tracking-wider text-gold border-l-2 border-gold pl-4 py-1">Home</a>
+      <a href="#rooms" onclick="closeMobileMenu()" class="text-lg font-serif tracking-wider hover:text-gold pl-4 py-1">Rooms & Suites</a>
+      <a href="#experiences" onclick="closeMobileMenu()" class="text-lg font-serif tracking-wider hover:text-gold pl-4 py-1">Experiences</a>
+      <a href="#dining" onclick="closeMobileMenu()" class="text-lg font-serif tracking-wider hover:text-gold pl-4 py-1">Dining</a>
+      <a href="#wellness" onclick="closeMobileMenu()" class="text-lg font-serif tracking-wider hover:text-gold pl-4 py-1">Wellness</a>
+      <a href="#gallery" onclick="closeMobileMenu()" class="text-lg font-serif tracking-wider hover:text-gold pl-4 py-1">Gallery</a>
+      <a href="#about" onclick="closeMobileMenu()" class="text-lg font-serif tracking-wider hover:text-gold pl-4 py-1">About Us</a>
+      <a href="#contact" onclick="closeMobileMenu()" class="text-lg font-serif tracking-wider hover:text-gold pl-4 py-1">Contact</a>
+    </nav>
+
+    <!-- Mobile Booking Button -->
+    <div class="space-y-4">
+      <button onclick="closeMobileMenu(); openBookingModal();" class="w-full py-3 bg-gold hover:bg-gold-light text-teal font-bold uppercase tracking-widest text-xs rounded shadow-gold transition duration-300 text-center">
+        Book Your Stay
+      </button>
+      <div class="text-center pt-4 border-t border-gold/15">
+        <p class="text-xs uppercase tracking-wider text-gold">Concierge Desk</p>
+        <a href="tel:+91294269890" class="text-sm font-semibold mt-1 block hover:text-gold transition">+91 294 269 890</a>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Backdrop for Mobile Drawer -->
+  <div id="mobile-menu-backdrop" onclick="closeMobileMenu()" class="fixed inset-0 z-40 bg-teal/60 backdrop-blur-sm hidden"></div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+    <!-- Hero Image Background with Ken Burns Zoom Effect -->
+    <div class="absolute inset-0 z-0">
+      <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=2070" 
+           alt="Surpanch Heritage Palace Golden Hour" 
+           class="w-full h-full object-cover scale-105 animate-[pulse_8s_infinite] transition-transform duration-1000">
+      <!-- Radial & Linear Gradient Overlays for Luxury Contrast -->
+      <div class="absolute inset-0 bg-gradient-to-t from-teal via-teal/40 to-teal/40 dark:from-teal dark:via-teal/40 dark:to-teal/40 light:from-teal/60 light:via-teal/20 light:to-teal/30"></div>
+      <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_20%,#0B2527_100%)] dark:bg-[radial-gradient(ellipse_at_center,transparent_20%,#0B2527_100%)] light:bg-[radial-gradient(ellipse_at_center,transparent_30%,rgba(11,37,39,0.5)_100%)]"></div>
+    </div>
+
+    <!-- Hero Content -->
+    <div class="relative z-10 text-center max-w-4xl px-6 flex flex-col items-center">
+      <!-- Small Heritage Crest Outline -->
+      <div class="mb-6 opacity-80 animate-[bounce_3s_infinite]">
+        <svg class="w-16 h-16 text-gold" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.5">
+          <!-- Palace Arch Outline in SVG -->
+          <path d="M50 15 C35 30 20 40 20 60 C20 75 35 85 50 85 C65 85 80 75 80 60 C80 40 65 30 50 15 Z" />
+          <path d="M50 25 C40 37 30 45 30 60 C30 70 40 77 50 77 C60 77 70 70 70 60 C70 45 60 37 50 25 Z" />
+          <line x1="50" y1="15" x2="50" y2="85" stroke-dasharray="2 2" />
+        </svg>
+      </div>
+
+      <!-- Tagline Mini -->
+      <p class="text-gold font-semibold uppercase tracking-[0.3em] text-xs sm:text-sm md:text-md mb-3 animate-[fadeInDown_1.5s_ease-out]">
+        Where Royal Heritage Meets Modern Luxury
+      </p>
+
+      <!-- Main Title -->
+      <h1 class="font-serif text-5xl sm:text-7xl md:text-8xl font-extrabold tracking-wider text-cream mb-4 drop-shadow-lg">
+        SURPANCH
+      </h1>
+
+      <!-- Subtitle -->
+      <p class="text-cream/90 font-light text-md sm:text-lg md:text-xl max-w-xl mb-10 tracking-wide font-sans leading-relaxed">
+        Step into a legacy of elegance. A majestic palace retreat nestled in the royal landscapes of Rajasthan.
+      </p>
+
+      <!-- Call To Actions -->
+      <div class="flex flex-col sm:flex-row items-center justify-center space-y-4 sm:space-y-0 sm:space-x-6 w-full max-w-md">
+        <a href="#rooms" class="w-full sm:w-auto px-8 py-4 border-2 border-gold text-gold hover:bg-gold hover:text-teal font-bold uppercase tracking-widest text-xs rounded transition duration-300 text-center shadow-gold">
+          Explore Rooms
+        </a>
+        <button onclick="openBookingModal()" class="w-full sm:w-auto px-8 py-4 bg-gold hover:bg-gold-light text-teal font-bold uppercase tracking-widest text-xs rounded shadow-gold-lg hover:scale-105 transform transition duration-300 text-center">
+          Book Your Stay
+        </button>
+      </div>
+    </div>
+
+    <!-- Scroll Down Indicator -->
+    <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 z-10 flex flex-col items-center">
+      <span class="text-[9px] uppercase tracking-[0.3em] text-cream/70 font-semibold mb-2">Explore Heritage</span>
+      <a href="#about" class="w-6 h-10 border border-gold/40 rounded-full flex items-start justify-center p-1.5 transition-colors hover:border-gold">
+        <span class="w-1.5 h-1.5 bg-gold rounded-full animate-bounce"></span>
+      </a>
+    </div>
+    
+    <!-- Hero Social Sidebars -->
+    <div class="hidden xl:flex absolute left-8 bottom-20 z-10 flex-col space-y-6 items-center">
+      <div class="w-0.5 h-20 bg-gold/30"></div>
+      <a href="#" class="text-cream/60 hover:text-gold transition text-sm"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#" class="text-cream/60 hover:text-gold transition text-sm"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#" class="text-cream/60 hover:text-gold transition text-sm"><i class="fa-brands fa-x-twitter"></i></a>
+    </div>
+  </section>
+
+  <!-- Welcome / About Section -->
+  <section id="about" class="relative py-24 md:py-32 overflow-hidden deco-grid bg-teal dark:bg-teal light:bg-cream-light">
+    <!-- Subtle Ambient Gradient -->
+    <div class="absolute inset-0 bg-gradient-to-b from-transparent via-gold/5 to-transparent pointer-events-none"></div>
+    
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        
+        <!-- Welcome Images Collage with Palace Arch Frame -->
+        <div class="relative reveal-left">
+          <!-- Main Archetypical Frame -->
+          <div class="relative p-2.5 border border-gold/30 rounded-t-[140px] overflow-hidden bg-teal-light/20 shadow-gold">
+            <img src="https://images.unsplash.com/photo-1605649487212-47bdab064df7?auto=format&fit=crop&q=80&w=1200" 
+                 alt="Surpanch Palace Courtyard" 
+                 class="rounded-t-[130px] w-full h-[450px] object-cover transition-transform duration-1000 hover:scale-105">
+          </div>
+          
+          <!-- Secondary Overlap Card -->
+          <div class="absolute -bottom-8 -right-6 md:-right-8 w-48 sm:w-64 p-2 bg-teal-light dark:bg-teal-light light:bg-white rounded-lg shadow-gold border border-gold/20 hidden sm:block">
+            <img src="https://images.unsplash.com/photo-1598977123418-45f04b615e0e?auto=format&fit=crop&q=80&w=600" 
+                 alt="Surpanch Architecture Detail" 
+                 class="w-full h-40 object-cover rounded">
+            <div class="p-3 text-center">
+              <p class="font-serif text-sm font-semibold text-gold">Imperial Courtyard</p>
+              <p class="text-[9px] uppercase tracking-wider text-cream/70 dark:text-cream/70 light:text-teal/70 mt-0.5">Est. 1876</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Welcome Text -->
+        <div class="space-y-8 reveal-right">
+          <div class="space-y-3">
+            <p class="text-gold font-semibold uppercase tracking-widest text-sm">A Legacy of Grace</p>
+            <h2 class="font-serif text-4xl md:text-5xl font-extrabold text-cream-light light:text-maroon leading-tight">
+              Where Royal Heritage Meets Modern Luxury
+            </h2>
+            <div class="w-20 h-0.5 bg-gold mt-4"></div>
+          </div>
+
+          <p class="text-cream/80 light:text-teal/80 leading-relaxed text-md font-light">
+            Originally constructed in the late 19th century as a private sanctuary for the royal assembly of Rajasthan, **Surpanch** has been lovingly restored to preserve its majestic architecture while embracing the pinnacle of 21st-century luxury. 
+          </p>
+
+          <p class="text-cream/80 light:text-teal/80 leading-relaxed text-md font-light">
+            Every arched gateway, hand-carved pillar, and marble floor tells a story of an bygone era of grace and chivalry. Experience authentic hospitality curated by our multi-generational royal staff, private dining under starry desert skies, and wellness sanctuaries configured according to age-old Ayurvedic principles.
+          </p>
+
+          <!-- Core Highlights -->
+          <div class="grid grid-cols-2 gap-6 pt-4">
+            <div class="flex items-start space-x-3">
+              <span class="text-gold text-2xl mt-1"><i class="fa-solid fa-crown"></i></span>
+              <div>
+                <h4 class="font-serif text-md font-bold text-cream-light light:text-teal">Royal Lineage</h4>
+                <p class="text-xs text-cream/70 light:text-teal/60 mt-1">Authentic Rajasthani architecture and art archives.</p>
+              </div>
+            </div>
+            <div class="flex items-start space-x-3">
+              <span class="text-gold text-2xl mt-1"><i class="fa-solid fa-gem"></i></span>
+              <div>
+                <h4 class="font-serif text-md font-bold text-cream-light light:text-teal">Modern Luxe</h4>
+                <p class="text-xs text-cream/70 light:text-teal/60 mt-1">State of the art technology, plunge pools, & smart automation.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-4">
+            <a href="#rooms" class="inline-flex items-center space-x-2 text-gold font-bold uppercase tracking-wider text-xs border-b border-gold pb-1.5 hover:text-gold-light hover:border-gold-light transition duration-300">
+              <span>View Rooms & Suites</span>
+              <i class="fa-solid fa-arrow-right-long text-[10px]"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Rooms & Suites Section -->
+  <section id="rooms" class="relative py-24 md:py-32 bg-teal-light dark:bg-teal-light light:bg-cream-dark/20 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+        <p class="text-gold font-semibold uppercase tracking-widest text-sm">Residences of Royalty</p>
+        <h2 class="font-serif text-4xl md:text-5xl font-extrabold text-cream-light light:text-maroon mt-2 leading-tight luxe-underline">
+          Rooms & Suites
+        </h2>
+        <p class="text-cream/70 light:text-teal/70 mt-6 font-light">
+          Each residence blends absolute seclusion, handcrafted vintage furniture, and panoramic views of palace lakes or mountains.
+        </p>
+      </div>
+
+      <!-- Room Cards Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
+        
+        <!-- Room 1 -->
+        <div class="group bg-teal dark:bg-teal light:bg-white rounded-2xl overflow-hidden border border-gold/10 hover:border-gold/30 shadow-lg hover:shadow-gold transition duration-500 reveal">
+          <div class="relative h-72 sm:h-80 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=1200" 
+                 alt="Deluxe Courtyard Room" 
+                 class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+            <span class="absolute top-4 left-4 bg-maroon text-cream text-[10px] font-bold uppercase tracking-wider py-1.5 px-3 rounded shadow">
+              Garden View
+            </span>
+          </div>
+          <div class="p-6 md:p-8 space-y-6">
+            <div class="flex justify-between items-start">
+              <div>
+                <h3 class="font-serif text-2xl font-bold text-cream-light light:text-teal group-hover:text-gold transition">Deluxe Courtyard Room</h3>
+                <p class="text-xs text-cream/60 light:text-teal/55 mt-1"><i class="fa-solid fa-maximize mr-1.5"></i> 480 sq. ft. | King Bed</p>
+              </div>
+              <div class="text-right">
+                <span class="text-xs text-gold uppercase tracking-wider block">Starts from</span>
+                <span class="text-xl font-bold text-cream-light light:text-maroon">₹18,000</span>
+                <span class="text-xs text-cream/50 light:text-teal/50">/night</span>
+              </div>
+            </div>
+            <p class="text-cream/70 light:text-teal/70 text-sm font-light leading-relaxed">
+              An elegant sanctuary overlooking beautifully manicured Mughlai courtyards. Features hand-woven tapestries, marble bathrooms, and a modern lounge.
+            </p>
+            <div class="flex items-center justify-between pt-4 border-t border-gold/10">
+              <span class="text-xs text-cream/60 light:text-teal/60"><i class="fa-solid fa-users mr-1"></i> Up to 2 Adults</span>
+              <button onclick="openBookingModal('Deluxe Courtyard Room')" class="px-5 py-2.5 bg-gold hover:bg-gold-light text-teal font-bold uppercase tracking-widest text-[10px] rounded shadow-gold transition duration-300">
+                Book Suite
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Room 2 -->
+        <div class="group bg-teal dark:bg-teal light:bg-white rounded-2xl overflow-hidden border border-gold/10 hover:border-gold/30 shadow-lg hover:shadow-gold transition duration-500 reveal">
+          <div class="relative h-72 sm:h-80 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&q=80&w=1200" 
+                 alt="Royal Heritage Suite" 
+                 class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+            <span class="absolute top-4 left-4 bg-gold text-teal text-[10px] font-bold uppercase tracking-wider py-1.5 px-3 rounded shadow">
+              Most Popular
+            </span>
+          </div>
+          <div class="p-6 md:p-8 space-y-6">
+            <div class="flex justify-between items-start">
+              <div>
+                <h3 class="font-serif text-2xl font-bold text-cream-light light:text-teal group-hover:text-gold transition">Royal Heritage Suite</h3>
+                <p class="text-xs text-cream/60 light:text-teal/55 mt-1"><i class="fa-solid fa-maximize mr-1.5"></i> 720 sq. ft. | Four Poster Bed</p>
+              </div>
+              <div class="text-right">
+                <span class="text-xs text-gold uppercase tracking-wider block">Starts from</span>
+                <span class="text-xl font-bold text-cream-light light:text-maroon">₹28,000</span>
+                <span class="text-xs text-cream/50 light:text-teal/50">/night</span>
+              </div>
+            </div>
+            <p class="text-cream/70 light:text-teal/70 text-sm font-light leading-relaxed">
+              Step into a sanctuary dressed in antique arches and hand-carved pillars. Includes a private terrace offering breathtaking sunset views over the palace hills.
+            </p>
+            <div class="flex items-center justify-between pt-4 border-t border-gold/10">
+              <span class="text-xs text-cream/60 light:text-teal/60"><i class="fa-solid fa-users mr-1"></i> Up to 3 Guests</span>
+              <button onclick="openBookingModal('Royal Heritage Suite')" class="px-5 py-2.5 bg-gold hover:bg-gold-light text-teal font-bold uppercase tracking-widest text-[10px] rounded shadow-gold transition duration-300">
+                Book Suite
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Room 3 -->
+        <div class="group bg-teal dark:bg-teal light:bg-white rounded-2xl overflow-hidden border border-gold/10 hover:border-gold/30 shadow-lg hover:shadow-gold transition duration-500 reveal">
+          <div class="relative h-72 sm:h-80 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&q=80&w=1200" 
+                 alt="Presidential Palace Suite" 
+                 class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+            <span class="absolute top-4 left-4 bg-maroon text-cream text-[10px] font-bold uppercase tracking-wider py-1.5 px-3 rounded shadow">
+              Butler Included
+            </span>
+          </div>
+          <div class="p-6 md:p-8 space-y-6">
+            <div class="flex justify-between items-start">
+              <div>
+                <h3 class="font-serif text-2xl font-bold text-cream-light light:text-teal group-hover:text-gold transition">Presidential Palace Suite</h3>
+                <p class="text-xs text-cream/60 light:text-teal/55 mt-1"><i class="fa-solid fa-maximize mr-1.5"></i> 1,400 sq. ft. | Emperor Bed</p>
+              </div>
+              <div class="text-right">
+                <span class="text-xs text-gold uppercase tracking-wider block">Starts from</span>
+                <span class="text-xl font-bold text-cream-light light:text-maroon">₹45,000</span>
+                <span class="text-xs text-cream/50 light:text-teal/50">/night</span>
+              </div>
+            </div>
+            <p class="text-cream/70 light:text-teal/70 text-sm font-light leading-relaxed">
+              The pinnacle of grandeur. Complete with a private infinity plunge pool, historical murals, expansive dressing rooms, and round-the-clock dedicated butler service.
+            </p>
+            <div class="flex items-center justify-between pt-4 border-t border-gold/10">
+              <span class="text-xs text-cream/60 light:text-teal/60"><i class="fa-solid fa-users mr-1"></i> Up to 4 Guests</span>
+              <button onclick="openBookingModal('Presidential Palace Suite')" class="px-5 py-2.5 bg-gold hover:bg-gold-light text-teal font-bold uppercase tracking-widest text-[10px] rounded shadow-gold transition duration-300">
+                Book Suite
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Room 4 -->
+        <div class="group bg-teal dark:bg-teal light:bg-white rounded-2xl overflow-hidden border border-gold/10 hover:border-gold/30 shadow-lg hover:shadow-gold transition duration-500 reveal">
+          <div class="relative h-72 sm:h-80 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&q=80&w=1200" 
+                 alt="Heritage Sanctuary Villa" 
+                 class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+            <span class="absolute top-4 left-4 bg-teal text-gold border border-gold/50 text-[10px] font-bold uppercase tracking-wider py-1.5 px-3 rounded shadow">
+              Private Villa
+            </span>
+          </div>
+          <div class="p-6 md:p-8 space-y-6">
+            <div class="flex justify-between items-start">
+              <div>
+                <h3 class="font-serif text-2xl font-bold text-cream-light light:text-teal group-hover:text-gold transition">Heritage Sanctuary Villa</h3>
+                <p class="text-xs text-cream/60 light:text-teal/55 mt-1"><i class="fa-solid fa-maximize mr-1.5"></i> 2,100 sq. ft. | Private Pool</p>
+              </div>
+              <div class="text-right">
+                <span class="text-xs text-gold uppercase tracking-wider block">Starts from</span>
+                <span class="text-xl font-bold text-cream-light light:text-maroon">₹60,000</span>
+                <span class="text-xs text-cream/50 light:text-teal/50">/night</span>
+              </div>
+            </div>
+            <p class="text-cream/70 light:text-teal/70 text-sm font-light leading-relaxed">
+              A private villa nestled in the desert valleys. Features a hand-carved stone bath, private terrace dining, courtyard fire pit, and unparalleled luxury features.
+            </p>
+            <div class="flex items-center justify-between pt-4 border-t border-gold/10">
+              <span class="text-xs text-cream/60 light:text-teal/60"><i class="fa-solid fa-users mr-1"></i> Up to 4 Guests</span>
+              <button onclick="openBookingModal('Heritage Sanctuary Villa')" class="px-5 py-2.5 bg-gold hover:bg-gold-light text-teal font-bold uppercase tracking-widest text-[10px] rounded shadow-gold transition duration-300">
+                Book Suite
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Signature Experiences Section -->
+  <section id="experiences" class="relative py-24 md:py-32 bg-teal dark:bg-teal light:bg-cream-light overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,transparent_30%,#0B2527_100%)] dark:bg-[radial-gradient(ellipse_at_top,transparent_30%,#0B2527_100%)] light:bg-[radial-gradient(ellipse_at_top,transparent_50%,rgba(245,240,230,0.5)_100%)] pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-6">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+        <p class="text-gold font-semibold uppercase tracking-widest text-sm">Curated Escapes</p>
+        <h2 class="font-serif text-4xl md:text-5xl font-extrabold text-cream-light light:text-maroon mt-2 leading-tight luxe-underline">
+          Signature Experiences
+        </h2>
+        <p class="text-cream/70 light:text-teal/70 mt-6 font-light">
+          Immerse yourself in carefully designed stories that celebrate the traditions, landscape, and soul of Rajasthan.
+        </p>
+      </div>
+
+      <!-- Grid of Experiences -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Exp 1 -->
+        <div class="group relative h-96 rounded-2xl overflow-hidden border border-gold/10 hover:border-gold/40 shadow-lg transition duration-500 reveal">
+          <img src="https://images.unsplash.com/photo-1542401886-65d6c61db217?auto=format&fit=crop&q=80&w=1200" 
+               alt="Private Dunes Safari" 
+               class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-teal via-teal/30 to-transparent group-hover:via-teal/50 transition duration-500"></div>
+          
+          <div class="absolute inset-x-0 bottom-0 p-6 space-y-2 transform translate-y-6 group-hover:translate-y-0 transition-transform duration-500">
+            <span class="text-gold text-2xl block"><i class="fa-solid fa-campground"></i></span>
+            <h3 class="font-serif text-xl font-bold text-cream">Private Dunes Safari</h3>
+            <p class="text-xs text-cream/70 opacity-0 group-hover:opacity-100 transition-opacity duration-500 leading-relaxed font-light">
+              Embark on a private camel trek into the dunes of Udaipur, culminating in a candlelit champagne dinner curated by a private chef.
+            </p>
+          </div>
+        </div>
+
+        <!-- Exp 2 -->
+        <div class="group relative h-96 rounded-2xl overflow-hidden border border-gold/10 hover:border-gold/40 shadow-lg transition duration-500 reveal">
+          <img src="https://images.unsplash.com/photo-1601050690597-df056fb49785?auto=format&fit=crop&q=80&w=1200" 
+               alt="Cultural Evenings" 
+               class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-teal via-teal/30 to-transparent group-hover:via-teal/50 transition duration-500"></div>
+          
+          <div class="absolute inset-x-0 bottom-0 p-6 space-y-2 transform translate-y-6 group-hover:translate-y-0 transition-transform duration-500">
+            <span class="text-gold text-2xl block"><i class="fa-solid fa-guitar"></i></span>
+            <h3 class="font-serif text-xl font-bold text-cream">Cultural Evenings</h3>
+            <p class="text-xs text-cream/70 opacity-0 group-hover:opacity-100 transition-opacity duration-500 leading-relaxed font-light">
+              Witness folk dancers and historical vocal performances in the palace's central marble courtyard around a roaring open fire.
+            </p>
+          </div>
+        </div>
+
+        <!-- Exp 3 -->
+        <div class="group relative h-96 rounded-2xl overflow-hidden border border-gold/10 hover:border-gold/40 shadow-lg transition duration-500 reveal">
+          <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&q=80&w=1200" 
+               alt="Royal Butler Service" 
+               class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-teal via-teal/30 to-transparent group-hover:via-teal/50 transition duration-500"></div>
+          
+          <div class="absolute inset-x-0 bottom-0 p-6 space-y-2 transform translate-y-6 group-hover:translate-y-0 transition-transform duration-500">
+            <span class="text-gold text-2xl block"><i class="fa-solid fa-user-tie"></i></span>
+            <h3 class="font-serif text-xl font-bold text-cream">Royal Butler Service</h3>
+            <p class="text-xs text-cream/70 opacity-0 group-hover:opacity-100 transition-opacity duration-500 leading-relaxed font-light">
+              Experience authentic care. Your personal butler anticipates every whim, from custom unpacking to curating private palace tours.
+            </p>
+          </div>
+        </div>
+
+        <!-- Exp 4 -->
+        <div class="group relative h-96 rounded-2xl overflow-hidden border border-gold/10 hover:border-gold/40 shadow-lg transition duration-500 reveal">
+          <img src="https://images.unsplash.com/photo-1566616213894-2d4e1baee5d8?auto=format&fit=crop&q=80&w=1200" 
+               alt="Yoga & Wellness" 
+               class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-teal via-teal/30 to-transparent group-hover:via-teal/50 transition duration-500"></div>
+          
+          <div class="absolute inset-x-0 bottom-0 p-6 space-y-2 transform translate-y-6 group-hover:translate-y-0 transition-transform duration-500">
+            <span class="text-gold text-2xl block"><i class="fa-solid fa-spa"></i></span>
+            <h3 class="font-serif text-xl font-bold text-cream">Somaras Wellness</h3>
+            <p class="text-xs text-cream/70 opacity-0 group-hover:opacity-100 transition-opacity duration-500 leading-relaxed font-light">
+              Awake to sunrise pranayama, followed by specialized ancient therapies with organic Ayurvedic oils in our sanctuary spa.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Dining Section -->
+  <section id="dining" class="relative py-24 md:py-32 bg-teal-light dark:bg-teal-light light:bg-cream-dark/10 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+        <p class="text-gold font-semibold uppercase tracking-widest text-sm">Culinary Heritage</p>
+        <h2 class="font-serif text-4xl md:text-5xl font-extrabold text-cream-light light:text-maroon mt-2 leading-tight luxe-underline">
+          Signature Dining
+        </h2>
+        <p class="text-cream/70 light:text-teal/70 mt-6 font-light">
+          From ancient royal recipes cooked over charcoal to high-altitude cocktails, embark on a legendary culinary journey.
+        </p>
+      </div>
+
+      <!-- Alternate Layout Rows -->
+      <div class="space-y-16 lg:space-y-24">
+        
+        <!-- Restaurant 1 -->
+        <div class="flex flex-col lg:flex-row items-center gap-10 lg:gap-16 reveal">
+          <!-- Image -->
+          <div class="w-full lg:w-1/2 relative">
+            <div class="relative p-2 border border-gold/30 rounded-t-[100px] overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=1200" 
+                   alt="Mewar - Royal Dining Room" 
+                   class="w-full h-80 sm:h-96 object-cover rounded-t-[90px] transition-transform duration-700 hover:scale-105">
+            </div>
+            <div class="absolute -bottom-4 -left-4 bg-maroon text-cream font-serif text-sm tracking-wider px-6 py-2 shadow-lg rounded">
+              Indian Royal Cuisine
+            </div>
+          </div>
+          <!-- Text Content -->
+          <div class="w-full lg:w-1/2 space-y-6">
+            <p class="text-gold font-semibold tracking-widest text-xs uppercase">Fine Dining Restaurant</p>
+            <h3 class="font-serif text-3xl md:text-4xl font-extrabold text-cream-light light:text-teal">Mewar</h3>
+            <p class="text-cream/80 light:text-teal/80 leading-relaxed font-light">
+              Mewar revives secret royal recipes sourced from ancient manuscripts. Dine surrounded by delicate gold-leaf ceilings, hand-cut crystal chandeliers, and classic live sitar music. Signature offerings include heritage slow-cooked mutton, smoked saffron curries, and handcrafted desserts.
+            </p>
+            <!-- Details list -->
+            <div class="flex space-x-6 text-xs uppercase tracking-wider text-gold font-medium">
+              <span><i class="fa-regular fa-clock mr-1.5"></i> Lunch & Dinner</span>
+              <span><i class="fa-solid fa-shirt mr-1.5"></i> Smart Casual / Formal</span>
+            </div>
+            <div class="pt-2">
+              <button onclick="openBookingModal()" class="px-6 py-3 border border-gold text-gold hover:bg-gold hover:text-teal font-bold uppercase tracking-wider text-xs rounded transition duration-300">
+                Reserve a Table
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Restaurant 2 -->
+        <div class="flex flex-col lg:flex-row-reverse items-center gap-10 lg:gap-16 reveal">
+          <!-- Image -->
+          <div class="w-full lg:w-1/2 relative">
+            <div class="relative p-2 border border-gold/30 rounded-t-[100px] overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1574966739982-2b783ab25394?auto=format&fit=crop&q=80&w=1200" 
+                   alt="The Gilded Canopy - Rooftop Sky Lounge" 
+                   class="w-full h-80 sm:h-96 object-cover rounded-t-[90px] transition-transform duration-700 hover:scale-105">
+            </div>
+            <div class="absolute -bottom-4 -right-4 bg-maroon text-cream font-serif text-sm tracking-wider px-6 py-2 shadow-lg rounded">
+              Rooftop & Bar
+            </div>
+          </div>
+          <!-- Text Content -->
+          <div class="w-full lg:w-1/2 space-y-6">
+            <p class="text-gold font-semibold tracking-widest text-xs uppercase">Sky Lounge & Grill</p>
+            <h3 class="font-serif text-3xl md:text-4xl font-extrabold text-cream-light light:text-teal">The Gilded Canopy</h3>
+            <p class="text-cream/80 light:text-teal/80 leading-relaxed font-light">
+              Perched atop the palace walls, The Gilded Canopy offers an open-air escape with a breathtaking 360-degree panorama of the illuminated lakes and desert forts. Enjoy bespoke cocktails infused with local spices, grilled wood-fired skewers, and relaxing lounge tempos.
+            </p>
+            <!-- Details list -->
+            <div class="flex space-x-6 text-xs uppercase tracking-wider text-gold font-medium">
+              <span><i class="fa-regular fa-clock mr-1.5"></i> Sunset & Night</span>
+              <span><i class="fa-solid fa-shirt mr-1.5"></i> Evening Elegance</span>
+            </div>
+            <div class="pt-2">
+              <button onclick="openBookingModal()" class="px-6 py-3 border border-gold text-gold hover:bg-gold hover:text-teal font-bold uppercase tracking-wider text-xs rounded transition duration-300">
+                Reserve a Table
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Amenities & Wellness Section -->
+  <section id="wellness" class="relative py-24 md:py-32 bg-teal dark:bg-teal light:bg-cream-light deco-grid overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6">
+      
+      <!-- Header -->
+      <div class="text-center max-w-2xl mx-auto mb-20 reveal">
+        <p class="text-gold font-semibold uppercase tracking-widest text-sm">Sanctuary of Comfort</p>
+        <h2 class="font-serif text-4xl md:text-5xl font-extrabold text-cream-light light:text-maroon mt-2 leading-tight luxe-underline">
+          Amenities & Wellness
+        </h2>
+        <p class="text-cream/70 light:text-teal/70 mt-6 font-light">
+          Enjoy unmatched world-class amenities designed to keep you pampered, relaxed, and fully connected.
+        </p>
+      </div>
+
+      <!-- Grid -->
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8">
+        
+        <!-- Amenity 1 -->
+        <div class="group flex flex-col items-center text-center p-6 bg-teal-light/40 dark:bg-teal-light/40 light:bg-white rounded-xl border border-gold/10 hover:border-gold/30 hover:-translate-y-2 transition duration-300 shadow reveal">
+          <div class="w-16 h-16 rounded-full bg-gold/10 flex items-center justify-center text-gold text-2xl group-hover:scale-110 transition duration-300">
+            <i class="fa-solid fa-water-ladder"></i>
+          </div>
+          <h4 class="font-serif text-md font-bold mt-4 text-cream-light light:text-teal">Infinity Pool</h4>
+          <p class="text-[10px] text-cream/60 light:text-teal/50 mt-1 uppercase tracking-wider">Lake Views</p>
+        </div>
+
+        <!-- Amenity 2 -->
+        <div class="group flex flex-col items-center text-center p-6 bg-teal-light/40 dark:bg-teal-light/40 light:bg-white rounded-xl border border-gold/10 hover:border-gold/30 hover:-translate-y-2 transition duration-300 shadow reveal">
+          <div class="w-16 h-16 rounded-full bg-gold/10 flex items-center justify-center text-gold text-2xl group-hover:scale-110 transition duration-300">
+            <i class="fa-solid fa-spa"></i>
+          </div>
+          <h4 class="font-serif text-md font-bold mt-4 text-cream-light light:text-teal">Ayurvedic Spa</h4>
+          <p class="text-[10px] text-cream/60 light:text-teal/50 mt-1 uppercase tracking-wider">Expert Therapists</p>
+        </div>
+
+        <!-- Amenity 3 -->
+        <div class="group flex flex-col items-center text-center p-6 bg-teal-light/40 dark:bg-teal-light/40 light:bg-white rounded-xl border border-gold/10 hover:border-gold/30 hover:-translate-y-2 transition duration-300 shadow reveal">
+          <div class="w-16 h-16 rounded-full bg-gold/10 flex items-center justify-center text-gold text-2xl group-hover:scale-110 transition duration-300">
+            <i class="fa-solid fa-dumbbell"></i>
+          </div>
+          <h4 class="font-serif text-md font-bold mt-4 text-cream-light light:text-teal">Wellness Gym</h4>
+          <p class="text-[10px] text-cream/60 light:text-teal/50 mt-1 uppercase tracking-wider">Modern Cardio</p>
+        </div>
+
+        <!-- Amenity 4 -->
+        <div class="group flex flex-col items-center text-center p-6 bg-teal-light/40 dark:bg-teal-light/40 light:bg-white rounded-xl border border-gold/10 hover:border-gold/30 hover:-translate-y-2 transition duration-300 shadow reveal">
+          <div class="w-16 h-16 rounded-full bg-gold/10 flex items-center justify-center text-gold text-2xl group-hover:scale-110 transition duration-300">
+            <i class="fa-solid fa-tree"></i>
+          </div>
+          <h4 class="font-serif text-md font-bold mt-4 text-cream-light light:text-teal">Palace Gardens</h4>
+          <p class="text-[10px] text-cream/60 light:text-teal/50 mt-1 uppercase tracking-wider">Peacock Sanctuary</p>
+        </div>
+
+        <!-- Amenity 5 -->
+        <div class="group flex flex-col items-center text-center p-6 bg-teal-light/40 dark:bg-teal-light/40 light:bg-white rounded-xl border border-gold/10 hover:border-gold/30 hover:-translate-y-2 transition duration-300 shadow reveal">
+          <div class="w-16 h-16 rounded-full bg-gold/10 flex items-center justify-center text-gold text-2xl group-hover:scale-110 transition duration-300">
+            <i class="fa-solid fa-bell-concierge"></i>
+          </div>
+          <h4 class="font-serif text-md font-bold mt-4 text-cream-light light:text-teal">24/7 Concierge</h4>
+          <p class="text-[10px] text-cream/60 light:text-teal/50 mt-1 uppercase tracking-wider">Curated Tours</p>
+        </div>
+
+        <!-- Amenity 6 -->
+        <div class="group flex flex-col items-center text-center p-6 bg-teal-light/40 dark:bg-teal-light/40 light:bg-white rounded-xl border border-gold/10 hover:border-gold/30 hover:-translate-y-2 transition duration-300 shadow reveal">
+          <div class="w-16 h-16 rounded-full bg-gold/10 flex items-center justify-center text-gold text-2xl group-hover:scale-110 transition duration-300">
+            <i class="fa-solid fa-handshake"></i>
+          </div>
+          <h4 class="font-serif text-md font-bold mt-4 text-cream-light light:text-teal">Banquets & Halls</h4>
+          <p class="text-[10px] text-cream/60 light:text-teal/50 mt-1 uppercase tracking-wider">Royal Events</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Photo Gallery Section -->
+  <section id="gallery" class="relative py-24 md:py-32 bg-teal-light dark:bg-teal-light light:bg-cream-dark/20 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+        <p class="text-gold font-semibold uppercase tracking-widest text-sm">Visual Splendour</p>
+        <h2 class="font-serif text-4xl md:text-5xl font-extrabold text-cream-light light:text-maroon mt-2 leading-tight luxe-underline">
+          Our Gallery
+        </h2>
+        <p class="text-cream/70 light:text-teal/70 mt-6 font-light">
+          A glimpse into the luxurious spaces, natural beauty, and delicate details of Surpanch.
+        </p>
+      </div>
+
+      <!-- Masonry Layout -->
+      <div class="columns-1 sm:columns-2 lg:columns-3 gap-6 space-y-6">
+        
+        <!-- Image 1 -->
+        <div class="group relative overflow-hidden rounded-xl border border-gold/10 hover:border-gold/30 shadow-md break-inside-avoid reveal">
+          <img src="https://images.unsplash.com/photo-1598977123418-45f04b615e0e?auto=format&fit=crop&q=80&w=1200" 
+               alt="Palace Fort Detail" 
+               class="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-teal/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+            <p class="font-serif text-sm font-semibold text-gold">Heritage Stone Architecture</p>
+          </div>
+        </div>
+
+        <!-- Image 2 -->
+        <div class="group relative overflow-hidden rounded-xl border border-gold/10 hover:border-gold/30 shadow-md break-inside-avoid reveal">
+          <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200" 
+               alt="Palace Poolside" 
+               class="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-teal/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+            <p class="font-serif text-sm font-semibold text-gold">Infinity Pool Under The Stars</p>
+          </div>
+        </div>
+
+        <!-- Image 3 -->
+        <div class="group relative overflow-hidden rounded-xl border border-gold/10 hover:border-gold/30 shadow-md break-inside-avoid reveal">
+          <img src="https://images.unsplash.com/photo-1605649487212-47bdab064df7?auto=format&fit=crop&q=80&w=1200" 
+               alt="Arch Gateway" 
+               class="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-teal/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+            <p class="font-serif text-sm font-semibold text-gold">Royal Arch Courtyard</p>
+          </div>
+        </div>
+
+        <!-- Image 4 -->
+        <div class="group relative overflow-hidden rounded-xl border border-gold/10 hover:border-gold/30 shadow-md break-inside-avoid reveal">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=1200" 
+               alt="Luxury Plated Dining" 
+               class="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-teal/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+            <p class="font-serif text-sm font-semibold text-gold">Curated Fine Dining Plates</p>
+          </div>
+        </div>
+
+        <!-- Image 5 -->
+        <div class="group relative overflow-hidden rounded-xl border border-gold/10 hover:border-gold/30 shadow-md break-inside-avoid reveal">
+          <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&q=80&w=1200" 
+               alt="Ayurvedic Treatment" 
+               class="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-teal/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+            <p class="font-serif text-sm font-semibold text-gold">Somaras Ayurvedic Therapy Suite</p>
+          </div>
+        </div>
+
+        <!-- Image 6 -->
+        <div class="group relative overflow-hidden rounded-xl border border-gold/10 hover:border-gold/30 shadow-md break-inside-avoid reveal">
+          <img src="https://images.unsplash.com/photo-1585135497273-1a86b09fe70e?auto=format&fit=crop&q=80&w=1200" 
+               alt="Landscape view of property" 
+               class="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-teal/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+            <p class="font-serif text-sm font-semibold text-gold">Panoramic Aravali Foothills View</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Guest Testimonials (Slider) -->
+  <section class="relative py-24 md:py-32 bg-teal dark:bg-teal light:bg-cream-light overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom,transparent_30%,#0B2527_100%)] dark:bg-[radial-gradient(ellipse_at_bottom,transparent_30%,#0B2527_100%)] light:bg-[radial-gradient(ellipse_at_bottom,transparent_50%,rgba(245,240,230,0.5)_100%)] pointer-events-none"></div>
+
+    <div class="max-w-5xl mx-auto px-6 relative">
+      <!-- Section Header -->
+      <div class="text-center mb-16 reveal">
+        <p class="text-gold font-semibold uppercase tracking-widest text-sm">Guest Diaries</p>
+        <h2 class="font-serif text-4xl md:text-5xl font-extrabold text-cream-light light:text-maroon mt-2 leading-tight luxe-underline">
+          Whispers of Elegance
+        </h2>
+      </div>
+
+      <!-- Testimonial Slider Wrapper -->
+      <div class="relative reveal bg-teal-light/30 dark:bg-teal-light/30 light:bg-white border border-gold/15 p-8 md:p-14 rounded-2xl shadow-gold max-w-3xl mx-auto">
+        <!-- Quote icon -->
+        <span class="absolute top-6 left-6 text-gold/10 text-7xl font-serif">“</span>
+
+        <!-- Slides -->
+        <div id="testimonial-container" class="relative overflow-hidden min-h-[220px]">
+          
+          <!-- Slide 1 -->
+          <div class="testimonial-slide transition-opacity duration-500 space-y-6">
+            <div class="flex items-center space-x-1 text-gold">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="text-md sm:text-lg italic font-light text-cream/90 light:text-teal/80 leading-relaxed">
+              "Surpanch is not just a hotel; it's a doorway to medieval Rajasthan, wrapped in modern indulgence. The private desert safari champagne dinner is something we will tell our grandchildren about. Phenomenal attention to detail!"
+            </p>
+            <div class="flex items-center space-x-4">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=200" 
+                   alt="Lady Sarah Hamilton" 
+                   class="w-12 h-12 rounded-full object-cover border border-gold">
+              <div>
+                <h4 class="font-serif text-sm font-semibold text-cream-light light:text-teal">Lady Sarah Hamilton</h4>
+                <p class="text-[10px] uppercase tracking-wider text-gold mt-0.5">London, UK</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 (Hidden initially) -->
+          <div class="testimonial-slide hidden transition-opacity duration-500 space-y-6">
+            <div class="flex items-center space-x-1 text-gold">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="text-md sm:text-lg italic font-light text-cream/90 light:text-teal/80 leading-relaxed">
+              "Every corner of this property is gorgeous. The rooms are grand, butler services are unmatched, and the Mewar restaurant serves curry that will expand your culinary horizons. An architectural masterwork."
+            </p>
+            <div class="flex items-center space-x-4">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=200" 
+                   alt="Devendra Singh" 
+                   class="w-12 h-12 rounded-full object-cover border border-gold">
+              <div>
+                <h4 class="font-serif text-sm font-semibold text-cream-light light:text-teal">Devendra Singh Rathore</h4>
+                <p class="text-[10px] uppercase tracking-wider text-gold mt-0.5">Mumbai, India</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3 (Hidden initially) -->
+          <div class="testimonial-slide hidden transition-opacity duration-500 space-y-6">
+            <div class="flex items-center space-x-1 text-gold">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="text-md sm:text-lg italic font-light text-cream/90 light:text-teal/80 leading-relaxed">
+              "The design is incredibly responsive to our needs. Waking up to views of local peacocks on our private balcony is unforgettable. The Ayurvedic massage restored my soul. Simply magnificent."
+            </p>
+            <div class="flex items-center space-x-4">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=200" 
+                   alt="Jean-Pierre Moreau" 
+                   class="w-12 h-12 rounded-full object-cover border border-gold">
+              <div>
+                <h4 class="font-serif text-sm font-semibold text-cream-light light:text-teal">Jean-Pierre Moreau</h4>
+                <p class="text-[10px] uppercase tracking-wider text-gold mt-0.5">Paris, France</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Controls -->
+        <div class="flex justify-end space-x-3 mt-8">
+          <button onclick="prevTestimonial()" class="w-10 h-10 border border-gold/40 text-gold hover:border-gold hover:bg-gold/10 rounded-full flex items-center justify-center transition focus:outline-none" aria-label="Previous Testimonial">
+            <i class="fa-solid fa-chevron-left text-sm"></i>
+          </button>
+          <button onclick="nextTestimonial()" class="w-10 h-10 border border-gold/40 text-gold hover:border-gold hover:bg-gold/10 rounded-full flex items-center justify-center transition focus:outline-none" aria-label="Next Testimonial">
+            <i class="fa-solid fa-chevron-right text-sm"></i>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact & Newsletter Footer -->
+  <section id="contact" class="relative py-24 md:py-32 bg-teal-light dark:bg-teal-light light:bg-cream-dark/20 overflow-hidden border-t border-gold/20">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+        
+        <!-- Contact Information -->
+        <div class="space-y-8 reveal-left">
+          <div class="space-y-3">
+            <p class="text-gold font-semibold uppercase tracking-widest text-sm">Royal Inquiries</p>
+            <h2 class="font-serif text-4xl font-extrabold text-cream-light light:text-maroon">Connect With Us</h2>
+            <div class="w-16 h-0.5 bg-gold mt-3"></div>
+          </div>
+          
+          <p class="text-cream/80 light:text-teal/80 font-light leading-relaxed">
+            Whether planning an intimate getaway, a destination royal wedding, or requesting special VIP services, our concierge desk is available 24/7 to assist.
+          </p>
+
+          <div class="space-y-4 font-light text-cream/90 light:text-teal/85">
+            <div class="flex items-center space-x-4">
+              <span class="w-10 h-10 rounded-full bg-gold/10 border border-gold/20 flex items-center justify-center text-gold"><i class="fa-solid fa-map-location-dot"></i></span>
+              <span>Surpanch Heritage Palace, Udaipur-Jodhpur Highway, Rajasthan, 313001, India</span>
+            </div>
+            <div class="flex items-center space-x-4">
+              <span class="w-10 h-10 rounded-full bg-gold/10 border border-gold/20 flex items-center justify-center text-gold"><i class="fa-solid fa-phone"></i></span>
+              <a href="tel:+91294269890" class="hover:text-gold transition">+91 294 269 890</a>
+            </div>
+            <div class="flex items-center space-x-4">
+              <span class="w-10 h-10 rounded-full bg-gold/10 border border-gold/20 flex items-center justify-center text-gold"><i class="fa-solid fa-envelope"></i></span>
+              <a href="mailto:concierge@surpanchhotel.com" class="hover:text-gold transition">concierge@surpanchhotel.com</a>
+            </div>
+          </div>
+
+          <!-- Mini Map Placeholder Frame -->
+          <div class="relative w-full h-48 rounded-xl overflow-hidden border border-gold/20 shadow-md">
+            <!-- Simulated elegant gold map style using overlay -->
+            <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&q=80&w=800" 
+                 alt="Surpanch Map Location Udaipur" 
+                 class="w-full h-full object-cover filter grayscale contrast-125 brightness-75">
+            <div class="absolute inset-0 bg-teal/50 dark:bg-teal/50 light:bg-transparent flex items-center justify-center">
+              <div class="p-3 bg-teal-light border border-gold rounded text-center text-cream shadow-lg">
+                <i class="fa-solid fa-location-crosshairs text-gold mb-1"></i>
+                <p class="text-[10px] font-bold uppercase tracking-wider">Udaipur Foothills</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form / Newsletter Signup -->
+        <div class="space-y-10 reveal-right bg-teal/40 dark:bg-teal/40 light:bg-white p-8 md:p-10 rounded-2xl border border-gold/10 shadow-lg">
+          
+          <!-- Direct Message Form -->
+          <div class="space-y-4">
+            <h3 class="font-serif text-xl font-bold text-cream-light light:text-teal">Write to the Concierge</h3>
+            <form onsubmit="handleContactSubmit(event)" class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <input type="text" placeholder="Full Name" required class="w-full bg-teal-light/50 dark:bg-teal-light/50 light:bg-cream-light border border-gold/20 rounded py-3 px-4 text-sm text-cream-light light:text-teal focus:outline-none focus:border-gold transition">
+                <input type="email" placeholder="Email Address" required class="w-full bg-teal-light/50 dark:bg-teal-light/50 light:bg-cream-light border border-gold/20 rounded py-3 px-4 text-sm text-cream-light light:text-teal focus:outline-none focus:border-gold transition">
+              </div>
+              <textarea placeholder="Your Message or Request Details..." rows="4" required class="w-full bg-teal-light/50 dark:bg-teal-light/50 light:bg-cream-light border border-gold/20 rounded py-3 px-4 text-sm text-cream-light light:text-teal focus:outline-none focus:border-gold transition"></textarea>
+              <button type="submit" class="px-6 py-3 bg-gold hover:bg-gold-light text-teal font-bold uppercase tracking-widest text-xs rounded transition duration-300 w-full shadow-gold">
+                Send Message
+              </button>
+            </form>
+            <p id="contact-success" class="hidden text-xs text-gold"><i class="fa-solid fa-check mr-1"></i> Message sent successfully. The royal concierge desk will contact you soon!</p>
+          </div>
+
+          <!-- Divider -->
+          <div class="relative flex py-2 items-center">
+            <div class="flex-grow border-t border-gold/15"></div>
+            <span class="flex-shrink mx-4 text-gold text-xs uppercase tracking-widest">Or</span>
+            <div class="flex-grow border-t border-gold/15"></div>
+          </div>
+
+          <!-- Newsletter -->
+          <div class="space-y-4">
+            <h3 class="font-serif text-xl font-bold text-cream-light light:text-teal">Subscribe to Chronicles</h3>
+            <p class="text-xs text-cream/70 light:text-teal/70 font-light leading-relaxed">
+              Receive updates on seasonal culinary menus, curated wellness escapes, and priority access notifications.
+            </p>
+            <form onsubmit="handleNewsletterSubmit(event)" class="flex flex-col sm:flex-row gap-2">
+              <input type="email" id="newsletter-email" placeholder="Enter email address" required class="flex-grow bg-teal-light/50 dark:bg-teal-light/50 light:bg-cream-light border border-gold/20 rounded py-3 px-4 text-sm text-cream-light light:text-teal focus:outline-none focus:border-gold transition">
+              <button type="submit" class="px-6 py-3 bg-maroon hover:bg-maroon-light text-cream font-bold uppercase tracking-widest text-xs rounded transition duration-300 shadow-maroon">
+                Subscribe
+              </button>
+            </form>
+            <p id="newsletter-success" class="hidden text-xs text-gold"><i class="fa-solid fa-check mr-1"></i> Subscribed! Welcome to the Royal Chronicles.</p>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- Main Footer -->
+  <footer class="bg-teal-dark dark:bg-teal-dark light:bg-teal text-cream/70 light:text-cream/80 py-16 border-t border-gold/10">
+    <div class="max-w-7xl mx-auto px-6">
+      
+      <!-- Columns Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+        
+        <!-- Brand Description -->
+        <div class="space-y-4">
+          <span class="font-serif text-2xl font-bold tracking-wider text-gold">SURPANCH</span>
+          <p class="text-xs font-light leading-relaxed">
+            Where classical North Indian royalty fuses with premium 21st-century comfort. Providing curated escapes and architectural wonders since 1876.
+          </p>
+          <!-- Social Icons -->
+          <div class="flex space-x-3 pt-2">
+            <a href="#" class="w-8 h-8 rounded-full bg-gold/10 border border-gold/20 hover:bg-gold hover:text-teal text-gold flex items-center justify-center transition text-xs"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="w-8 h-8 rounded-full bg-gold/10 border border-gold/20 hover:bg-gold hover:text-teal text-gold flex items-center justify-center transition text-xs"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="w-8 h-8 rounded-full bg-gold/10 border border-gold/20 hover:bg-gold hover:text-teal text-gold flex items-center justify-center transition text-xs"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="w-8 h-8 rounded-full bg-gold/10 border border-gold/20 hover:bg-gold hover:text-teal text-gold flex items-center justify-center transition text-xs"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="space-y-4">
+          <h4 class="font-serif text-sm font-bold text-cream-light uppercase tracking-wider">Quick Navigation</h4>
+          <ul class="space-y-2 text-xs font-light">
+            <li><a href="#" class="hover:text-gold transition">Home Sanctuary</a></li>
+            <li><a href="#rooms" class="hover:text-gold transition">Rooms & Suites</a></li>
+            <li><a href="#experiences" class="hover:text-gold transition">Signature Experiences</a></li>
+            <li><a href="#dining" class="hover:text-gold transition">Dining & Lounges</a></li>
+            <li><a href="#wellness" class="hover:text-gold transition">Wellness & Ayurvedic Spa</a></li>
+          </ul>
+        </div>
+
+        <!-- Secondary Information -->
+        <div class="space-y-4">
+          <h4 class="font-serif text-sm font-bold text-cream-light uppercase tracking-wider">Useful Information</h4>
+          <ul class="space-y-2 text-xs font-light">
+            <li><a href="#" class="hover:text-gold transition">Palace History Archives</a></li>
+            <li><a href="#" class="hover:text-gold transition">Events & Royal Weddings</a></li>
+            <li><a href="#" class="hover:text-gold transition">Media Kit & Press</a></li>
+            <li><a href="#" class="hover:text-gold transition">Careers at Surpanch</a></li>
+            <li><a href="#" class="hover:text-gold transition">COVID-19 Hygiene Protocols</a></li>
+          </ul>
+        </div>
+
+        <!-- Heritage Locations Info -->
+        <div class="space-y-4">
+          <h4 class="font-serif text-sm font-bold text-cream-light uppercase tracking-wider">Surpanch Properties</h4>
+          <ul class="space-y-2 text-xs font-light">
+            <li><span class="text-gold font-medium">Udaipur</span> — Palace & Sanctuary (Current Location)</li>
+            <li><span class="text-gold font-medium">Jaisalmer</span> — Dunes Retreat (Coming 2027)</li>
+            <li><span class="text-gold font-medium">Jaipur</span> — Haveli (Coming 2028)</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Divider & Legal Section -->
+      <div class="border-t border-gold/10 pt-8 flex flex-col md:flex-row items-center justify-between text-xs font-light">
+        <p>© 2026 Surpanch Heritage Hotels Ltd. All rights reserved.</p>
+        <div class="flex space-x-6 mt-4 md:mt-0">
+          <a href="#" class="hover:text-gold transition">Privacy Policy</a>
+          <a href="#" class="hover:text-gold transition">Terms of Service</a>
+          <a href="#" class="hover:text-gold transition">Sitemap</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Vanilla Javascript for Interactions and Scroll Revelations -->
+  <script>
+    // ----------------------------------------------------
+    // Navbar Scroll Effect
+    // ----------------------------------------------------
+    const header = document.getElementById('sticky-header');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        header.classList.remove('bg-transparent', 'border-transparent');
+        header.classList.add('bg-teal/95', 'backdrop-blur-md', 'border-gold/10', 'shadow-lg');
+        // If in light mode, set navbar color accordingly
+        if (!document.documentElement.classList.contains('dark')) {
+          header.classList.remove('bg-teal/95');
+          header.classList.add('bg-cream-light/95');
+        }
+      } else {
+        header.classList.remove('bg-teal/95', 'bg-cream-light/95', 'backdrop-blur-md', 'border-gold/10', 'shadow-lg');
+        header.classList.add('bg-transparent', 'border-transparent');
+      }
+    });
+
+    // ----------------------------------------------------
+    // Scroll-Back to Top Button
+    // ----------------------------------------------------
+    const backToTopBtn = document.getElementById('back-to-top');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 500) {
+        backToTopBtn.classList.remove('hidden');
+      } else {
+        backToTopBtn.classList.add('hidden');
+      }
+    });
+
+    // ----------------------------------------------------
+    // Dark / Light Mode Switcher Functionality
+    // ----------------------------------------------------
+    const themeToggleBtn = document.getElementById('theme-toggle');
+    const themeToggleMobileBtn = document.getElementById('theme-toggle-mobile');
+    const themeToggleFloatingBtn = document.getElementById('theme-toggle-floating');
+    
+    const themeIcon = document.getElementById('theme-icon');
+    const themeIconMobile = document.getElementById('theme-icon-mobile');
+    const themeIconFloating = document.getElementById('theme-icon-floating');
+
+    function toggleTheme() {
+      const htmlEl = document.documentElement;
+      const isDark = htmlEl.classList.contains('dark');
+      
+      if (isDark) {
+        htmlEl.classList.remove('dark');
+        htmlEl.classList.add('light');
+        localStorage.setItem('theme', 'light');
+        updateThemeIcons(false);
+        // Refresh navbar if scrolled
+        if (window.scrollY > 50) {
+          header.classList.remove('bg-teal/95');
+          header.classList.add('bg-cream-light/95');
+        }
+      } else {
+        htmlEl.classList.remove('light');
+        htmlEl.classList.add('dark');
+        localStorage.setItem('theme', 'dark');
+        updateThemeIcons(true);
+        // Refresh navbar if scrolled
+        if (window.scrollY > 50) {
+          header.classList.remove('bg-cream-light/95');
+          header.classList.add('bg-teal/95');
+        }
+      }
+    }
+
+    function updateThemeIcons(isDark) {
+      if (isDark) {
+        // Show sun icon (toggle to light)
+        themeIcon.className = "fa-solid fa-sun text-lg";
+        themeIconMobile.className = "fa-solid fa-sun text-lg";
+        themeIconFloating.className = "fa-solid fa-sun text-lg";
+      } else {
+        // Show moon icon (toggle to dark)
+        themeIcon.className = "fa-solid fa-moon text-lg";
+        themeIconMobile.className = "fa-solid fa-moon text-lg";
+        themeIconFloating.className = "fa-solid fa-moon text-lg";
+      }
+    }
+
+    // Set initial state based on storage
+    const storedTheme = localStorage.getItem('theme') || 'dark';
+    if (storedTheme === 'light') {
+      document.documentElement.classList.remove('dark');
+      document.documentElement.classList.add('light');
+      updateThemeIcons(false);
+    } else {
+      document.documentElement.classList.add('dark');
+      updateThemeIcons(true);
+    }
+
+    themeToggleBtn.addEventListener('click', toggleTheme);
+    themeToggleMobileBtn.addEventListener('click', toggleTheme);
+    themeToggleFloatingBtn.addEventListener('click', toggleTheme);
+
+    // ----------------------------------------------------
+    // Mobile Navigation Drawer Toggle
+    // ----------------------------------------------------
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileMenuBackdrop = document.getElementById('mobile-menu-backdrop');
+
+    function openMobileMenu() {
+      mobileMenu.classList.remove('translate-x-full');
+      mobileMenuBackdrop.classList.remove('hidden');
+    }
+
+    function closeMobileMenu() {
+      mobileMenu.classList.add('translate-x-full');
+      mobileMenuBackdrop.classList.add('hidden');
+    }
+
+    // ----------------------------------------------------
+    // Booking Modal Functionality
+    // ----------------------------------------------------
+    const bookingModal = document.getElementById('booking-modal');
+    const modalFormContent = document.getElementById('modal-form-content');
+    const modalSuccessContent = document.getElementById('modal-success-content');
+    const roomTypeSelect = document.getElementById('modal-room-type');
+
+    function openBookingModal(preSelectedRoom = "") {
+      bookingModal.classList.remove('opacity-0', 'pointer-events-none');
+      // Scale-in transition
+      bookingModal.firstElementChild.classList.remove('scale-95');
+      bookingModal.firstElementChild.classList.add('scale-100');
+
+      if (preSelectedRoom) {
+        roomTypeSelect.value = preSelectedRoom;
+      }
+      
+      // Auto-set checkin date to tomorrow and checkout to day after tomorrow if empty
+      const today = new Date();
+      const tomorrow = new Date(today);
+      tomorrow.setDate(tomorrow.getDate() + 1);
+      const dayAfter = new Date(tomorrow);
+      dayAfter.setDate(dayAfter.getDate() + 2);
+
+      const checkInInput = document.getElementById('modal-check-in');
+      const checkOutInput = document.getElementById('modal-check-out');
+
+      if (!checkInInput.value) {
+        checkInInput.value = tomorrow.toISOString().split('T')[0];
+      }
+      if (!checkOutInput.value) {
+        checkOutInput.value = dayAfter.toISOString().split('T')[0];
+      }
+    }
+
+    function closeBookingModal() {
+      bookingModal.firstElementChild.classList.remove('scale-100');
+      bookingModal.firstElementChild.classList.add('scale-95');
+      bookingModal.classList.add('opacity-0', 'pointer-events-none');
+
+      // Reset Modal Content state after transition closes
+      setTimeout(() => {
+        modalFormContent.classList.remove('hidden');
+        modalSuccessContent.classList.add('hidden');
+      }, 300);
+    }
+
+    // Modal click out to close
+    bookingModal.addEventListener('click', (e) => {
+      if (e.target === bookingModal) {
+        closeBookingModal();
+      }
+    });
+
+    function handleBookingSubmit(event) {
+      event.preventDefault();
+      
+      // Random reference generator
+      const refNum = 'SP-' + Math.floor(100000 + Math.random() * 900000);
+      document.getElementById('booking-reference-id').innerText = refNum;
+
+      // Swap contents
+      modalFormContent.classList.add('hidden');
+      modalSuccessContent.classList.remove('hidden');
+    }
+
+    // ----------------------------------------------------
+    // Testimonial Slider Functionality
+    // ----------------------------------------------------
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.testimonial-slide');
+
+    function showTestimonial(index) {
+      slides.forEach((slide) => slide.classList.add('hidden'));
+      slides[index].classList.remove('hidden');
+      
+      // Smooth fade-in
+      slides[index].style.opacity = 0;
+      setTimeout(() => {
+        slides[index].style.opacity = 1;
+      }, 50);
+    }
+
+    function nextTestimonial() {
+      currentSlide = (currentSlide + 1) % slides.length;
+      showTestimonial(currentSlide);
+    }
+
+    function prevTestimonial() {
+      currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+      showTestimonial(currentSlide);
+    }
+
+    // Auto rotate every 8 seconds
+    setInterval(() => {
+      nextTestimonial();
+    }, 8000);
+
+    // ----------------------------------------------------
+    // Contact & Newsletter Form Functionality
+    // ----------------------------------------------------
+    function handleContactSubmit(event) {
+      event.preventDefault();
+      const form = event.target;
+      const successMsg = document.getElementById('contact-success');
+      
+      successMsg.classList.remove('hidden');
+      form.reset();
+
+      setTimeout(() => {
+        successMsg.classList.add('hidden');
+      }, 5000);
+    }
+
+    function handleNewsletterSubmit(event) {
+      event.preventDefault();
+      const form = event.target;
+      const successMsg = document.getElementById('newsletter-success');
+      
+      successMsg.classList.remove('hidden');
+      form.reset();
+
+      setTimeout(() => {
+        successMsg.classList.add('hidden');
+      }, 5000);
+    }
+
+    // ----------------------------------------------------
+    // Scroll Reveal Observers (Animations)
+    // ----------------------------------------------------
+    const observerOptions = {
+      root: null,
+      rootMargin: '0px',
+      threshold: 0.15
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+        }
+      });
+    }, observerOptions);
+
+    // Targets
+    document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach((el) => {
+      observer.observe(el);
+    });
+
+  </script>
+</body>
+</html>
